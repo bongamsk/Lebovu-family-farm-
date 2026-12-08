@@ -1,6 +1,6 @@
 # Lebovu Family Farm
 
-**Fresh from our family to your table — Luyengo, Malkerns, Eswatini**
+**Fresh from our family to your table — Luyengo, Manzini, Eswatini**
 
 Lebovu Family Farm grows chickens, rabbits, tilapia, vegetables, herbs, fruit and honey — and processes them into Farm Boxes, Lebovu Fresh Drinks, jams, chutneys and dried products through Lebovu Agro-Processing (Pty) Ltd.
 
